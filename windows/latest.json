@@ -1,4 +1,4 @@
 {
-  "payload": "{\"format\":\"garmo-release-v1\",\"app\":\"garmo-windows\",\"platform\":\"win32-x64\",\"version\":\"1.0.3\",\"url\":\"https://github.com/MSyaraff/Garmo-Releases/releases/download/v1.0.3/Garmo-Setup.exe\",\"size\":112957706,\"sha256\":\"7e5ba4799df3e2e8f144bdd59af4ed1a42fbe0f4b34382cb288ee50546d382fc\",\"notes\":\"Garmo 1.0.3: preview kenal pasti setiap Smart Object dengan tepat (rakam semula template di Koleksi), editor kedudukan zoom-out, butang kaki editor kemas.\",\"publishedAt\":\"2026-11-22T19:06:20.838Z\"}",
-  "signature": "YxYuG3/eOjFgX6E4it07YwIbAfJMLlH5ZAMg5djfn50txRo99nS4wBdQN4j7TkOPr/bgNdraztha/eVLUQLVCw=="
+  "payload": "{\"format\":\"garmo-release-v1\",\"app\":\"garmo-windows\",\"platform\":\"win32-x64\",\"version\":\"1.0.4\",\"url\":\"https://github.com/MSyaraff/Garmo-Releases/releases/download/v1.0.4/Garmo-Setup.exe\",\"size\":113093343,\"sha256\":\"81d28a8207cedfcfed6cbbc230fa06b4dc330bd61352150b404431291acbe8a1\",\"notes\":\"Garmo 1.0.4: kongsi mockup TIFF/PSB kini kekal format asal; template yang tersalah nama dibaiki automatik (ralat 'open options are incorrect').\",\"publishedAt\":\"2026-12-09T16:57:25.098Z\"}",
+  "signature": "+09XULf+rdiLKykZcaKErCWKxHft+StufIwDElxTa5rXgzS74J6KaLD2Y4fMsuxiTyTl5B5OOVc8myFvsWCZAw=="
 }
