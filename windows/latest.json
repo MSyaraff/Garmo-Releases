@@ -1,4 +1,4 @@
 {
-  "payload": "{\"format\":\"garmo-release-v1\",\"app\":\"garmo-windows\",\"platform\":\"win32-x64\",\"version\":\"1.0.5\",\"url\":\"https://github.com/MSyaraff/Garmo-Releases/releases/download/v1.0.5/Garmo-Setup.exe\",\"size\":113064947,\"sha256\":\"1babd7b03f85893200cc6317d6fbda2a702e69213a388bfcfd7985b8ec3add84\",\"notes\":\"Kumpulan mockup & saiz kad di Koleksi; Tukar fail PSD & Salin kedudukan; Studio tak bertindih; tarikh kecil dalam PNG/PSD; panel AI: Set tak hilang bila copy-paste/tukar tab, butang besar, Semak bahagian.\",\"publishedAt\":\"2026-12-31T12:46:09.942Z\"}",
-  "signature": "y1LKIoyEKY6EeKh4nT5NWUzzrvhPYbm7UW7Pva8IOeMD3q6Tt1FWu8/NFL0+pqMG5jwXhEEH3rlMBcd0VU70Dg=="
+  "payload": "{\"format\":\"garmo-release-v1\",\"app\":\"garmo-windows\",\"platform\":\"win32-x64\",\"version\":\"1.0.6\",\"url\":\"https://github.com/MSyaraff/Garmo-Releases/releases/download/v1.0.6/Garmo-Setup.exe\",\"size\":112985639,\"sha256\":\"612599777c068cedacc73ee8273c708ebb41c3e530eeb7d42b5bfbe5d700afc3\",\"notes\":\"Pilih background dari satu fail PSD: preview terus di Studio, satu background untuk satu kali jana. Lihat CHANGELOG.\",\"publishedAt\":\"2026-12-31T16:31:53.518Z\"}",
+  "signature": "NtFyy7NDVddKdbIS7pExoLEGTTasCnStf4Ki6gknseO9E/gNATxmovyEe3hO8dDJQUbXNYZ3Dr+Prc9QK0BTAA=="
 }
