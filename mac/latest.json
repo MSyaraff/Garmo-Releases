@@ -1,4 +1,4 @@
 {
-  "payload": "{\"format\":\"garmo-release-v1\",\"app\":\"garmo-mac\",\"platform\":\"darwin-arm64\",\"version\":\"1.0.4\",\"url\":\"https://github.com/MSyaraff/Garmo-Releases/releases/download/v1.0.4/Garmo-Mac.zip\",\"size\":120882126,\"sha256\":\"b0e6d6ac44a166453023bcfa603407aa6c28004a82f046912d2ec859a2a1ac15\",\"notes\":\"Garmo 1.0.4: kongsi mockup TIFF/PSB kini kekal format asal; template yang tersalah nama dibaiki automatik (ralat 'open options are incorrect').\",\"publishedAt\":\"2026-12-09T16:57:25.000Z\"}",
-  "signature": "DPsYLWQ+cDE9kPXYcVh7eHqxLUofS5IvUQLL5114lUkW7F+wxvqx5HCict2nl/+TLbrz1AXyprT9gi5M94S5AQ=="
+  "payload": "{\"format\":\"garmo-release-v1\",\"app\":\"garmo-mac\",\"platform\":\"darwin-arm64\",\"version\":\"1.0.5\",\"url\":\"https://github.com/MSyaraff/Garmo-Releases/releases/download/v1.0.5/Garmo-Mac.zip\",\"size\":120890595,\"sha256\":\"a0c9a0f0c283cd2d50c2b968bd51d05ee636a657a4785fa8d7476d5da7418ea1\",\"notes\":\"Kumpulan mockup & saiz kad di Koleksi; Tukar fail PSD & Salin kedudukan; Studio tak bertindih; tarikh kecil dalam PNG/PSD; panel AI: Set tak hilang bila copy-paste/tukar tab, butang besar, Semak bahagian.\",\"publishedAt\":\"2026-12-31T12:46:09.886Z\"}",
+  "signature": "vqMhMIEDvlfMakdhY01oEU03fvxbDt/VFfMbHU1lh3PuKEJ+omXfdO+XnM9cSmN5RlJWfbYQLfShn7bsYDBlCA=="
 }
