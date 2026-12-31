@@ -1,4 +1,4 @@
 {
-  "payload": "{\"format\":\"garmo-release-v1\",\"app\":\"garmo-mac\",\"platform\":\"darwin-arm64\",\"version\":\"1.0.6\",\"url\":\"https://github.com/MSyaraff/Garmo-Releases/releases/download/v1.0.6/Garmo-Mac.zip\",\"size\":120895711,\"sha256\":\"ecbb4867d0a8e2f33789433f2fea91bbb8b1f84c95691b64d1fafbf185efc944\",\"notes\":\"Pilih background dari satu fail PSD: preview terus di Studio, satu background untuk satu kali jana. Lihat CHANGELOG.\",\"publishedAt\":\"2026-12-31T16:31:53.445Z\"}",
-  "signature": "rSmdqgf3rAEHW/jkbN0GkfFq8Aa6C6wJzzgY4YYs8CoH/J6iOtXLt/Z1hvPHIMNRix+GzgfU1ZqrkqDGgl/ZAg=="
+  "payload": "{\"format\":\"garmo-release-v1\",\"app\":\"garmo-mac\",\"platform\":\"darwin-arm64\",\"version\":\"1.0.7\",\"url\":\"https://github.com/MSyaraff/Garmo-Releases/releases/download/v1.0.7/Garmo-Mac.zip\",\"size\":120895762,\"sha256\":\"42fb587b29f87311bb3a8fbff968c88982f805893f415247606fee2e5749ee23\",\"notes\":\"Pilihan background kini dalam kad di lajur kiri Studio (grid, boleh skrol). Lihat CHANGELOG.\",\"publishedAt\":\"2026-12-31T17:32:16.103Z\"}",
+  "signature": "/1lQ2Jsqd4Zjjbmi6nAqrg+p30Yngqi6ukds9hmizg0oF9RoJ2+3+xKHl/xKsuxiYiUn1StZppur2D9B1AyrCw=="
 }
