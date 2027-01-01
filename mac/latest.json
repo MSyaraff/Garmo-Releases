@@ -1,4 +1,4 @@
 {
-  "payload": "{\"format\":\"garmo-release-v1\",\"app\":\"garmo-mac\",\"platform\":\"darwin-arm64\",\"version\":\"1.0.7\",\"url\":\"https://github.com/MSyaraff/Garmo-Releases/releases/download/v1.0.7/Garmo-Mac.zip\",\"size\":120895762,\"sha256\":\"42fb587b29f87311bb3a8fbff968c88982f805893f415247606fee2e5749ee23\",\"notes\":\"Pilihan background kini dalam kad di lajur kiri Studio (grid, boleh skrol). Lihat CHANGELOG.\",\"publishedAt\":\"2026-12-31T17:32:16.103Z\"}",
-  "signature": "/1lQ2Jsqd4Zjjbmi6nAqrg+p30Yngqi6ukds9hmizg0oF9RoJ2+3+xKHl/xKsuxiYiUn1StZppur2D9B1AyrCw=="
+  "payload": "{\"format\":\"garmo-release-v1\",\"app\":\"garmo-mac\",\"platform\":\"darwin-arm64\",\"version\":\"1.0.8\",\"url\":\"https://github.com/MSyaraff/Garmo-Releases/releases/download/v1.0.8/Garmo-Mac.zip\",\"size\":120896160,\"sha256\":\"60f635b5f8b08c77b66e2cb6a62e4eaa4a142669bddb97cfb3ecaa76183666ce\",\"notes\":\"Betulkan Illustrator Not Responding bila panel Garmo dibuka pada fail besar.\",\"publishedAt\":\"2027-01-01T07:57:59.471Z\"}",
+  "signature": "hFUXwyvVVEfPqt8J6ZoXCnif/0Y0pq9UJw+k6eW55tyjCTLOEpjFCBjAKAGtp++jOlS8dEuMgUB5dVWgrGXfCQ=="
 }
