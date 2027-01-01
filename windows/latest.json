@@ -1,4 +1,4 @@
 {
-  "payload": "{\"format\":\"garmo-release-v1\",\"app\":\"garmo-windows\",\"platform\":\"win32-x64\",\"version\":\"1.0.7\",\"url\":\"https://github.com/MSyaraff/Garmo-Releases/releases/download/v1.0.7/Garmo-Setup.exe\",\"size\":112984947,\"sha256\":\"8020c8bfaa544538fe402b5803749d0908485c299207730636e14eaabcd702ed\",\"notes\":\"Pilihan background kini dalam kad di lajur kiri Studio (grid, boleh skrol). Lihat CHANGELOG.\",\"publishedAt\":\"2026-12-31T17:32:16.149Z\"}",
-  "signature": "CrSbrTwxr0VNAyHvw9AxP9b/c6JVcFFUegsgogA8hrsiMIKQPK6CrDB0yJVLnly/Cdq0QAr4c1XKNmkMbkaRDA=="
+  "payload": "{\"format\":\"garmo-release-v1\",\"app\":\"garmo-windows\",\"platform\":\"win32-x64\",\"version\":\"1.0.8\",\"url\":\"https://github.com/MSyaraff/Garmo-Releases/releases/download/v1.0.8/Garmo-Setup.exe\",\"size\":113013217,\"sha256\":\"b3acca43dff28405b81349d22428bc9775f00dda4af7b616dc4fce4da94fc54e\",\"notes\":\"Betulkan Illustrator Not Responding bila panel Garmo dibuka pada fail besar.\",\"publishedAt\":\"2027-01-01T07:57:59.521Z\"}",
+  "signature": "THvkrvkY/VNvk3fejW0wBTg7FIaiEMYb1FhWSA30Pg6D0xYSaKdFcEKRHZahCZ5PNOqNN0A7qc+TMvqFDxkkAA=="
 }
